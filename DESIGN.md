@@ -159,3 +159,14 @@ music: a rising cue for the strike window, a soft chord when a
 catch is logged. They begin only after the first interaction, they
 can be muted from the note button, and nothing in the game requires
 hearing them — every audio cue has a visual twin on screen.
+
+## Why replay works
+
+A ninety-second round ends before frustration can settle, and the
+ledger gives the next attempt a concrete shape: one more deep fish,
+one fewer snapped line, a strike timed instead of guessed. Because
+the seed can be shared, two players can fish the identical pond and
+compare ledgers rather than luck. And because the trophy is rare
+without being required, there is always a story the fen has not
+told yet — the cast where the sturgeon finally rises in the last
+ten seconds of light.

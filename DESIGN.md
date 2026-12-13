@@ -101,3 +101,61 @@ the one place these notes cannot claim to have stood. If the target
 ever moves, move it by one small fish — about 65 points — and watch
 whether deep water still feels necessary; that feeling, not the
 arithmetic, is the balance.
+
+## Species by species
+
+Each fish exists to teach one part of the cast:
+
+- **Wickfin (65)** is the tutorial that swims. It lives shallow,
+  bites generously, and forgives a late strike, so a first-time
+  player lands something inside the opening cast and learns the
+  ledger exists.
+- **Ribbon Dace (85)** adds speed. It crosses mid-water quickly, so
+  the lesson shifts from waiting to placement: cast where it will
+  be, not where it is.
+- **Blush Bream (105)** rewards patience in deep water. It is slow
+  to arrive and slow to fight, trading the player's time for a
+  dependable score.
+- **Inkwell Perch (135)** is the deepest standard fish and the
+  backbone of a winning survey; two perch and two mid-water fish
+  already threaten the target.
+- **Copper Pike (160)** is the sprinter: fastest approach, shortest
+  strike window, hardest fight. It is the fish the hooked screenshot
+  shows because it is the moment the game is most itself.
+- **Halo Sturgeon (285)** is deliberately rare and deliberately
+  huge. At a third of the target it converts a mediocre round into
+  a winning one, which keeps every late cast hopeful.
+- **Old Boot (5)** is the joke with a job: it proves the pond can
+  say no, and its five points make even junk feel recorded rather
+  than erased.
+
+## Where the seconds go
+
+A clean cast budgets roughly like this: two seconds to aim, one to
+charge and release, three to five waiting for the bite, one for the
+strike, five to eight fighting, and a breath to read the ledger.
+That is why five casts is a good round and six is a great one. It
+also explains the escalation choices: shrinking the bite window and
+strengthening drift attack the waiting phase, which is where a
+comfortable player would otherwise bank time.
+
+## Failure should be readable
+
+There are exactly three ways to lose a fish, and each names its own
+cause. Striking before the prompt spooks it, so the player learns
+patience. Holding tension too high snaps the line, so the player
+learns pulses. Leaving slack lets it shake free, so the player
+learns that releasing is a decision, not a rest. No failure is
+random, and none needs a tutorial paragraph: the pond shows what
+happened, the ledger shows what it cost, and the next cast is the
+correction. That loop — attempt, legible failure, adjusted attempt —
+is the whole teaching method, and it is why the game can stay at
+one button without feeling thin.
+
+## Sound, kept small
+
+The synthesized plips and the landing chord are feedback, not
+music: a rising cue for the strike window, a soft chord when a
+catch is logged. They begin only after the first interaction, they
+can be muted from the note button, and nothing in the game requires
+hearing them — every audio cue has a visual twin on screen.

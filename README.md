@@ -4,83 +4,103 @@
 [![rank](https://make.fun/badge/best-fishing-game-20261213-1200/nau-cheezy/sunken-hour-20261213/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard)
 [![reward](https://make.fun/badge/best-fishing-game-20261213-1200/nau-cheezy/sunken-hour-20261213/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 
-Survey Lantern Fen during the last 90 seconds of daylight and land
-460 points' worth of fish. A warm, illustrated wetland above the
-waterline; a cool, translucent cross-section below it. The angler
-frames the left bank, the pond fills the center, and the species
-ledger anchors the right edge.
+An entry for the [make.fun](https://make.fun) fishing-game bounty.
+Lantern Fen at dusk: ninety seconds of usable light, an open ledger,
+and a survey that only counts if you land 460 points of fish. Above
+the surface the wetland is warm and illustrated; below it the pond is
+a cool cross-section where every fish can be seen deciding.
 
-A single self-contained `game/index.html` (canvas 2D, inline CSS/JS,
-no network requests, works offline). Open it in a desktop browser, or
-serve the folder with any static file server. It also plays at 390px
-wide, with the ledger stacked below the pond.
+## Play it
 
-## How to play
+Open `game/index.html` in a desktop browser, or serve this folder
+with any static file server. The game is one self-contained page —
+canvas 2D with inline style and script, no network requests, fully
+offline, and happy running from `file://`. At phone width (390px)
+the species ledger stacks beneath the pond instead of squeezing it.
 
-- **Aim:** move the pointer or use the arrow keys to adjust the cast.
-  The surface ring marks the landing point.
-- **Cast:** hold Cast or Space to charge, then release. The lure
-  sinks and drifts with the seeded wind.
-- **Strike:** a nibble gives advance warning. Tap when **HOOK NOW**
-  appears to set the hook; tapping early spooks the fish.
-- **Reel:** pulse Reel or Space to keep tension in the green.
-  Sustained excess tension snaps the line, and prolonged slack lets
-  the fish escape.
-- **Land:** safe reeling drains stamina and brings the fish to the
-  surface. Species and size determine points.
-- **Progression:** fish get faster and warier as light fades, bite
-  windows shrink, and drift strengthens.
-- **Ledger:** each species has an illustrated entry with its base
-  value. Landed catches fill in counts and update the best catch.
-- **Results:** the round ends with species totals, best catch, and
-  hook accuracy (successful hooks divided by casts).
-- **Keys:** `P` / `Esc` pause, `X` lift the lure. Synthesized plips,
-  strike cues, and a landing chord begin after interaction; the note
-  button toggles sound.
+## The ninety seconds
 
-## The pond guide
+Every cast runs the same small ritual, and the skill is rhythm:
 
-| Species | Base points | Notes |
+- **Aim** with the pointer or the arrow keys. The ring on the surface
+  is where your lure will land, and depth decides who can notice it.
+- **Cast** by holding the Cast button or Space to charge, then
+  letting go. The lure sinks and drifts with the seeded wind.
+- **Strike** when the warning turns into the HOOK NOW prompt. Tap
+  early and you spook the fish; tap late and it leaves with the bait.
+- **Reel** in pulses — Reel button or Space — keeping the tension
+  needle in the green. Hold too hard for too long and the line snaps;
+  leave slack and the fish shakes free.
+- **Land** the fish by draining its stamina, and the catch is entered
+  in the ledger with its species, size and points.
+
+As the light fades the fen gets less forgiving: fish move faster,
+bite windows shrink, and the drift strengthens, so the last casts
+are the tense ones. The round closes with species totals, your best
+catch, and hook accuracy — successful hooks over casts made.
+
+Useful keys: `P` or `Esc` pauses, `X` lifts the lure back out. Small
+synthesized sounds — plips, a strike cue, a landing chord — start
+after your first interaction, and the note button silences them.
+
+## Who lives in the fen
+
+| Species | Base points | Temperament |
 | --- | ---: | --- |
-| Wickfin | 65 | shallow, forgiving bite window |
-| Ribbon Dace | 85 | quick, mid-water |
-| Blush Bream | 105 | deep and slow |
-| Inkwell Perch | 135 | deepest of the standard five |
-| Copper Pike | 160 | fastest, shortest window |
-| Halo Sturgeon | 285 | the trophy |
+| Wickfin | 65 | shallow water, generous bite window |
+| Ribbon Dace | 85 | quick and mid-water |
+| Blush Bream | 105 | deep, slow, steady |
+| Inkwell Perch | 135 | the deepest of the standard five |
+| Copper Pike | 160 | fastest fish, shortest window |
+| Halo Sturgeon | 285 | the trophy; a third of the target alone |
 | Old Boot | 5 | junk, as always |
 
-## URL parameters
+A winning survey usually means four or five honest catches, or three
+catches plus the sturgeon. Bank-hugging small fry will not reach 460,
+so the numbers quietly push you toward deeper, riskier water while
+the clock drains — that push is the game.
 
-- `?seed=7` — start screen and a fresh, deterministic 90-second round
-  (same seed, same fish, wind, and scenery).
-- `?seed=7&state=play` — mid-round: 0:54 left, two catches, 130
-  points, lure sinking with line and splash ring visible.
-- `?seed=7&state=hooked` — a Copper Pike on the line, rod bent,
-  tension meter active.
-- `?seed=7&state=catch` — a Blush Bream breaking the surface for
-  +111 points, third catch entered in the ledger.
-- `?seed=7&state=win` — completed survey: 714 points, five catches,
-  hook accuracy, trophy best catch.
-- `?seed=7&state=lose` — time-expired result with the same breakdown
-  and a restart button.
+## Deterministic scenes
 
-Screenshot states hold their opening frame until gameplay input, so
-captures are reproducible.
+A seed deals the same fish, wind and scenery every time, and a state
+parameter freezes a named moment until your first input:
 
-## Packaging
+- `game/index.html?seed=7` — a fresh, reproducible ninety seconds.
+- `game/index.html?seed=7&state=play` — mid-round, lure sinking,
+  0:54 left, two catches and 130 points on the ledger.
+- `game/index.html?seed=7&state=hooked` — a Copper Pike on the line,
+  rod bent, tension meter live.
+- `game/index.html?seed=7&state=catch` — a Blush Bream breaking the
+  surface for +111, third entry in the ledger.
+- `game/index.html?seed=7&state=win` — survey complete: 714 points,
+  five catches, the sturgeon as best catch.
+- `game/index.html?seed=7&state=lose` — time expired, same breakdown,
+  restart offered.
 
-`main.ts` (Node 22, standard library only) copies `game/` and
-`screenshots/` into the output directory and writes `dossier.json`
-using the vendored library in `vendor/`. Local check:
+The four screenshots in `screenshots/` are 1280×480 captures of these
+frozen scenes; the first by name is the cover.
+
+## Repository layout
+
+- `game/index.html` — the complete game, self-contained.
+- `screenshots/` — the seeded captures described above.
+- `main.ts` — the entry packager, Node 22 standard library only.
+- `vendor/makefun-game.ts` — vendored dossier builder, unchanged.
+- `DESIGN.md` — design notes behind the balance numbers.
+- `LICENSE` — MIT.
+
+## Packaging the entry
+
+The packager copies `game/` and `screenshots/` into an output folder
+and writes `dossier.json` there for the judges:
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+mkdir -p out
+MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Running it twice produces byte-identical output. Screenshots live in
-`screenshots/`; the first by name is the cover.
-
-## License
-
-MIT — see `LICENSE`.
+Two runs over the same commit produce byte-identical output. That
+check, a full simulated cast-to-catch round on `file://` with an
+empty console, and a 390px layout pass are how this entry was
+verified before submission. No score ever leaves the page, and the
+only thing the game remembers between visits is nothing at all.
